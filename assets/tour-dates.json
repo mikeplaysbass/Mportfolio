@@ -1,25 +1,5 @@
 [
   {
-    "isoDate": "2026-11-21T20:00:00-05:00",
-    "month": "NOV",
-    "day": "21",
-    "weekday": "SAT",
-    "year": "2026",
-    "summary": "Private Event",
-    "city": "New York",
-    "country": "New York",
-    "venueLocation": "",
-    "artist": "Element Music",
-    "optionalLink": "",
-    "venue": "Private",
-    "tourName": "",
-    "region": "US",
-    "category": "us",
-    "hasTickets": false,
-    "ticketUrl": "#contact",
-    "source": "calendar"
-  },
-  {
     "isoDate": "2026-11-28T00:00:00-05:00",
     "month": "NOV",
     "day": "28",
