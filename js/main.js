@@ -10,6 +10,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initHeroVideo();
   initMobileNav();
+  initSmoothScroll();
   initTourFilters();
   initMediaModal();
   initForms();
@@ -159,6 +160,29 @@ function initMobileNav() {
     if (!isInsideDrawer) {
       closeMenu(true);
     }
+  });
+}
+
+/**
+ * 1b. Accessible In-Page Smooth Scrolling
+ * Ensures buttery momentum scrolling on mobile while retaining smooth glide on link clicks
+ */
+function initSmoothScroll() {
+  const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    // Skip links inside mobile nav dialog which already manage drawer closing
+    if (link.closest('#mobile-nav-dialog')) return;
+
+    link.addEventListener('click', (e) => {
+      const targetId = link.getAttribute('href');
+      if (!targetId || targetId === '#' || targetId.length <= 1) return;
+      const targetEl = document.querySelector(targetId);
+      if (targetEl) {
+        e.preventDefault();
+        targetEl.scrollIntoView({ behavior: isReducedMotion ? 'auto' : 'smooth' });
+        history.pushState(null, '', targetId);
+      }
+    });
   });
 }
 
@@ -878,8 +902,11 @@ function initPhotoCarousel() {
     }
   }, { passive: true });
 
-  // Responsive repositioning on resize
+  // Responsive repositioning on resize (only if width changes, ignoring vertical address bar collapse)
+  let lastCarouselWidth = window.innerWidth;
   window.addEventListener('resize', () => {
+    if (window.innerWidth === lastCarouselWidth) return;
+    lastCarouselWidth = window.innerWidth;
     update3DCarousel();
   }, { passive: true });
 

@@ -169,21 +169,17 @@ html {
   line-height: 1.6;
   color: var(--text-primary);
   background-color: var(--bg-primary);
-  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
-  overscroll-behavior: none;
-  overscroll-behavior-y: none;
 }
 
 body {
-  min-height: 100dvh;
+  min-height: 100vh;
+  min-height: 100svh;
   background-color: var(--bg-primary);
   color: var(--text-primary);
   display: flex;
   flex-direction: column;
   padding-bottom: env(safe-area-inset-bottom);
-  overscroll-behavior: none;
-  overscroll-behavior-y: none;
 }
 
 /* Eliminate component-level overflow while preserving zoomability */
@@ -806,7 +802,8 @@ ul, ol {
 
 .hero {
   position: relative;
-  min-height: 100dvh;
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   align-items: flex-end;
   overflow: hidden;
