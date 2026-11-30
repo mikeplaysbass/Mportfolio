@@ -1,25 +1,5 @@
 [
   {
-    "isoDate": "2026-11-28T00:00:00-05:00",
-    "month": "NOV",
-    "day": "28",
-    "weekday": "SAT",
-    "year": "2026",
-    "summary": "Sounds Of Someone Tour",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "venueLocation": "",
-    "artist": "Elmiene",
-    "optionalLink": "https://www.instagram.com/elmiene/?hl=en",
-    "venue": "Paradiso",
-    "tourName": "Sounds Of Someone Tour",
-    "region": "UK & EU",
-    "category": "uk-eu",
-    "hasTickets": true,
-    "ticketUrl": "https://www.paradiso.nl/en/program/elmiene/2860874",
-    "source": "calendar"
-  },
-  {
     "isoDate": "2026-11-29T00:00:00-05:00",
     "month": "NOV",
     "day": "29",
