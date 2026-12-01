@@ -1,25 +1,5 @@
 [
   {
-    "isoDate": "2026-11-29T00:00:00-05:00",
-    "month": "NOV",
-    "day": "29",
-    "weekday": "SUN",
-    "year": "2026",
-    "summary": "Sounds Of Someone Tour",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "venueLocation": "",
-    "artist": "Elmiene",
-    "optionalLink": "https://www.instagram.com/elmiene/?hl=en",
-    "venue": "Melkweg",
-    "tourName": "Sounds Of Someone Tour",
-    "region": "UK & EU",
-    "category": "uk-eu",
-    "hasTickets": true,
-    "ticketUrl": "https://www.ticketmaster.nl/event/121766188?brand=nl_melkweg",
-    "source": "calendar"
-  },
-  {
     "isoDate": "2026-11-30T00:00:00-05:00",
     "month": "NOV",
     "day": "30",
