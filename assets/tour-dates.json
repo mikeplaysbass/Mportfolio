@@ -1,25 +1,5 @@
 [
   {
-    "isoDate": "2026-12-02T00:00:00-05:00",
-    "month": "DEC",
-    "day": "02",
-    "weekday": "WED",
-    "year": "2026",
-    "summary": "Sounds Of Someone Tour",
-    "city": "Paris",
-    "country": "France",
-    "venueLocation": "",
-    "artist": "Elmiene",
-    "optionalLink": "https://www.instagram.com/elmiene/?hl=en",
-    "venue": "Salle Pleyel",
-    "tourName": "Sounds Of Someone Tour",
-    "region": "UK & EU",
-    "category": "uk-eu",
-    "hasTickets": true,
-    "ticketUrl": "https://billetterie.aegpresents.fr/fr/manifestation/elmiene-billet/idmanif/648462/codtypadh/FCM/numadh/01/codeconf/FTMS01",
-    "source": "calendar"
-  },
-  {
     "isoDate": "2026-12-03T00:00:00-05:00",
     "month": "DEC",
     "day": "03",
