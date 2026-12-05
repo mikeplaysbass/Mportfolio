@@ -1,25 +1,5 @@
 [
   {
-    "isoDate": "2026-12-03T00:00:00-05:00",
-    "month": "DEC",
-    "day": "03",
-    "weekday": "THU",
-    "year": "2026",
-    "summary": "Sounds Of Someone Tour",
-    "city": "Brussels",
-    "country": "Belgium",
-    "venueLocation": "",
-    "artist": "Elmiene",
-    "optionalLink": "https://www.instagram.com/elmiene/?hl=en",
-    "venue": "Ancienne Belgique",
-    "tourName": "Sounds Of Someone Tour",
-    "region": "UK & EU",
-    "category": "uk-eu",
-    "hasTickets": true,
-    "ticketUrl": "https://www.abconcerts.be/en/agenda/elmiene/a10Qw00000FKcbZIAT/d1a4e8a241b19a444fbe79a04181eed2616f15b510321ee80153cc7508e36645",
-    "source": "calendar"
-  },
-  {
     "isoDate": "2026-12-05T00:00:00-05:00",
     "month": "DEC",
     "day": "05",
