@@ -1,25 +1,5 @@
 [
   {
-    "isoDate": "2026-12-05T00:00:00-05:00",
-    "month": "DEC",
-    "day": "05",
-    "weekday": "SAT",
-    "year": "2026",
-    "summary": "Sounds Of Someone Tour",
-    "city": "Bristol",
-    "country": "United Kingdom",
-    "venueLocation": "",
-    "artist": "Elmiene",
-    "optionalLink": "https://www.instagram.com/elmiene/?hl=en",
-    "venue": "O2 Academy (Bristol)",
-    "tourName": "Sounds Of Someone Tour",
-    "region": "UK & EU",
-    "category": "uk-eu",
-    "hasTickets": true,
-    "ticketUrl": "https://www.aegpresents.co.uk/elmiene-artist-presale/",
-    "source": "calendar"
-  },
-  {
     "isoDate": "2026-12-06T00:00:00-05:00",
     "month": "DEC",
     "day": "06",
