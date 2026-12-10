@@ -1,25 +1,5 @@
 [
   {
-    "isoDate": "2026-12-08T00:00:00-05:00",
-    "month": "DEC",
-    "day": "08",
-    "weekday": "TUE",
-    "year": "2026",
-    "summary": "Sounds Of Someone Tour",
-    "city": "London",
-    "country": "United Kingdom",
-    "venueLocation": "",
-    "artist": "Elmiene",
-    "optionalLink": "https://www.instagram.com/elmiene/?hl=en",
-    "venue": "Eventim Apollo",
-    "tourName": "Sounds Of Someone Tour",
-    "region": "UK & EU",
-    "category": "uk-eu",
-    "hasTickets": true,
-    "ticketUrl": "https://www.aegpresents.co.uk/elmiene-artist-presale/",
-    "source": "calendar"
-  },
-  {
     "isoDate": "2026-12-10T00:00:00-05:00",
     "month": "DEC",
     "day": "10",
